@@ -270,7 +270,7 @@ const MedicalVoiceAssistant = {
 
     const fala = new SpeechSynthesisUtterance(texto);
     fala.rate = 1.57;
-    fala.pitch = 0.30;
+    fala.pitch = 1.0;
     fala.volume = 1.5;
 
     const vozes = speechSynthesis.getVoices();
